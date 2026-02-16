@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+</head>
+<body>
+
+    <h1>Welcome to the Homepage</h1>
+    <p>This is our home page</p>
+
+    <!-- Display image -->
+    <img src="{% static 'images/BMW.jfif' %}" alt="BMW" width="200">
+
+    <nav>
+        <a href="{% url 'index' %}">Home</a> |
+        <a href="{% url 'contactus' %}">Contact Us</a>
+    </nav>
+
+</body>
+</html>
+
